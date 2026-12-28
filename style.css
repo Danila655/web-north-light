@@ -1,0 +1,55 @@
+:root {
+    --primaryTextColor: #f4f7f5;
+    --secondaryTextColor: #f4f7f5;
+    --accentGoldColor: #e5a93c;
+
+    --backgroundColor: #0f171a;
+
+    --backgrounCardColor: #182429;
+    --cardBorderColor: rgba(255, 255, 255, 0.1);
+
+    --statusColor: #4ea89d;
+    --errorColor: #e68e7d;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--backgroundColor);
+    color: var(--primaryTextColor);
+    min-height: 100vh;
+    scroll-behavior: smooth;
+    text-rendering: optimizeSpeed;
+    line-height: 1.5;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration-skip-ink: auto;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+    color: inherit;
+}
+
+

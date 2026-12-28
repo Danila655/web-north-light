@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North light</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- шапка -->
+    <header id="header">
+        <img src="images/logo.png" alt="logo" class="logo">
+        <nav>
+            <a href="#sets-section">Наборы</a>
+            <a href="#constructor-section">Конструктор</a>
+            <a href="#delivery-section">Доставка</a>
+            <a href="#contact-section">Контакт</a>
+            <a href="#FAQ-section">FAQ</a>
+        </nav>
+        <button type="button"><span class="dot"></span>Снег:</button>
+    </header>
+
+
+    <main>
+
+        <!-- hero секция -->
+        <section class="hero-section">
+            <p class="quote">
+                <hr>Подарки, которые согревают
+            </p>
+            <div>
+                <div>
+                    <h1>Тепло, <span>собранное</span> в коробке</h1>
+                    <p>Крафтовые наборы, горячие напитки и маленькие радости для тех, кто рядом. Соберём за один день —
+                        вы успеете подарить.</p>
+                    <button type="button">Собрать свой бокс</button>
+                </div>
+                <img src="images/hero.png" alt="hero-image">
+            </div>
+
+            <div>
+                <div>
+                    <p>До Нового года</p>
+                    <p>Еще немного</p>
+                </div>
+                <div class="countdown" aria-label="Таймер обратного отсчёта">
+                    <div class="countdown-item">
+                        <span class="countdown-value" data-unit="days">03</span>
+                        <span class="countdown-label">дней</span>
+                    </div>
+
+                    <span class="countdown-separator" aria-hidden="true">:</span>
+
+                    <div class="countdown-item">
+                        <span class="countdown-value" data-unit="hours">06</span>
+                        <span class="countdown-label">часов</span>
+                    </div>
+
+                    <span class="countdown-separator" aria-hidden="true">:</span>
+
+                    <div class="countdown-item">
+                        <span class="countdown-value" data-unit="minutes">00</span>
+                        <span class="countdown-label">минут</span>
+                    </div>
+
+                    <span class="countdown-separator" aria-hidden="true">:</span>
+
+                    <div class="countdown-item">
+                        <span class="countdown-value" data-unit="seconds">44</span>
+                        <span class="countdown-label">секунд</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- секция наборов -->
+        <section class="sets-section" id="sets-section">
+            <div>
+                <div>
+                    <p class="quote">
+                        <hr>Подарки со вкусом
+                    </p>
+                    <h2>Готовые <span>наборы</span></h2>
+                    <div>
+                        <button class="filter-button" data-filter="all">Все</button>
+                        <button class="filter-button" data-filter="drinks">Напитки</button>
+                        <button class="filter-button" data-filter="decorations">Декор</button>
+                        <button class="filter-button" data-filter="sweets">Сладости</button>
+                    </div>
+                </div>
+                <p>Собрали любимые сочетания для зимних вечеров — останется только выбрать адресата.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="img-container">
+                        <img src="images/cards/box1.jpeg" alt="Имбирный старт">
+                    </div>
+                    <p class="card__name">Имбирный старт<span class="card__price">$32</span></p>
+                    <p class="card__ingreients">чай, мёд и пряники</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <img src="images/cards/box2.jpeg" alt="Тёплый плед">
+                    </div>
+                    <p class="card__name">Тёплый плед<span class="card__price">$54</span></p>
+                    <p class="card__ingreients">плед, какао и свеча</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <img src="images/cards/box3.jpeg" alt="Хвойный вечер">
+                    </div>
+                    <p class="card__name">Хвойный вечер<span class="card__price">$38</span></p>
+                    <p class="card__ingreients">свеча, чай и варенье</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <img src="images/cards/box4.jpeg" alt="Какао-пауза">
+                    </div>
+                    <p class="card__name">Какао-пауза<span class="card__price">$29</span></p>
+                    <p class="card__ingreients">какао, маршмэллоу и чашка</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+
+                    </div>
+                    <div class="img-container">
+                        <img src="images/cards/box5.jpeg" alt="Сладкое письмо">
+                    </div>
+                    <p class="card__name">Сладкое письмо<span class="card__price">$24</span></p>
+                    <p class="card__ingreients">шоколад и открытка</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <img src="images/cards/box6.jpeg" alt="Снежное утро">
+                    </div>
+                    <p class="card__name">Снежное утро<span class="card__price">$45</span></p>
+                    <p class="card__ingreients">кофе, носки и мёд</p>
+                    <div class="card__badge">В наличии</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- секци конструктора -->
+        <section class="constructor-section" id="constructor-section">
+            <div class="constructor-intro">
+                <div class="quote">
+                    <hr>Твой рецепт уюта
+                </div>
+                <h2>Соберите свой <span>набор</span></h2>
+                <p>Выберите размер, добавьте любимые мелочи и оставьте пожелание — мы соберём всё за вас.</p>
+                <p>Соберём за 1 день</p>
+            </div>
+
+
+            <div class="constructor-form">
+                <div class="instruction">
+                    <p class="instruction__number">01</p>
+                    <p class="instruction__name">Выберите размер</p>
+                    <hr class="instruction__line">
+                </div>
+
+                <div class="choice">
+                    <label class="choice-size">
+                        <input type="radio" name="box-size" value="S" checked>
+                        <span class="choice-size__size">S</span>
+                        <span class="choice-size__description">2–3 позиции</span>
+                        <span class="choice-size__price">$18</span>
+                    </label>
+                    <label class="choice-size">
+                        <input type="radio" name="box-size" value="M">
+                        <span class="choice-size__size">M</span>
+                        <span class="choice-size__description">4–5 позиций</span>
+                        <span class="choice-size__price">$28</span>
+                    </label>
+                    <label class="choice-size">
+                        <input type="radio" name="box-size" value="L">
+                        <span class="choice-size__size">L</span>
+                        <span class="choice-size__description">6–7 позиций</span>
+                        <span class="choice-size__price">$38</span>
+                    </label>
+                </div>
+
+
+                <div class="instruction">
+                    <p class="instruction__number">02</p>
+                    <p class="instruction__name">Добавьте к набору</p>
+                    <hr class="instruction__line">
+                </div>
+
+
+                <div class="choice">
+                    <label class="choice-product">
+                        <input type="checkbox" class="choice-prouct__check" name="extras" value="Свеча">
+                        <span class="choice-product__name">Ароматная свеча</span>
+                        <span class="choice-product__price">+$8</span>
+                    </label>
+                    <label class="choice-product">
+                        <input type="checkbox" class="choice-prouct__check" name="extras" value="Открытка">
+                        <span class="choice-product__name">Открытка с пожеланием</span>
+                        <span class="choice-product__price">+$3</span>
+                    </label>
+                    <label class="choice-product">
+                        <input type="checkbox" class="choice-prouct__check" name="extras" value="Мёд">
+                        <span class="choice-product__name">Баночка мёда</span>
+                        <span class="choice-product__price">+$6</span>
+                    </label>
+                </div>
+
+
+                <div class="instruction">
+                    <p class="instruction__number">03</p>
+                    <p class="instruction__name">Добавьте пожелание</p>
+                    <hr class="instruction__line">
+                </div>
+
+
+                <div class="wish">
+                    <label for="wish-tone">Настроение набора</label>
+                    <select name="wish-tone" id="wish-tone">
+                        <option value="cozy">Уютный вечер</option>
+                        <option value="sweet">Сладкий сюрприз</option>
+                        <option value="festive">Праздничное настроение</option>
+                    </select>
+                    <label for="wish-message">Пожелание к заказу</label>
+                    <textarea name="wish-message" id="wish-message" maxlength="120"
+                        placeholder="Например, любимый чай или цвет упаковки"></textarea>
+                </div>
+
+
+                <div class="total">
+                    <p>Стоимость набора</p>
+                    <p>от $18</p>
+                    <button type="button">Оставить заявку</button>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- секция достаки -->
+        <section class="delivery-section" id="delivery-section">
+            <div>
+                <div class="quote">
+                    <hr>Как всё происходит
+                </div>
+                <h2>Подарок будет <span>готов вовремя</span></h2>
+            </div>
+            <div class="blocks">
+                <div class="block">
+                    <p>01</p>
+                    <p>Выберите набор</p>
+                    <p>или соберите свой</p>
+                </div>
+                <div class="block">
+                    <p>02</p>
+                    <p>Оставьте заявку</p>
+                    <p>мы свяжемся в течение часа</p>
+                </div>
+                <div class="block">
+                    <p>03</p>
+                    <p>Заберите заказ</p>
+                    <p>самовывоз или доставка</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- секция контакта -->
+        <section class="contact-section" id="contact-section">
+            <div>
+                <div class="quote">
+                    <hr>Почти готово
+                </div>
+                <h2>Оформить <span>предзаказ</span></h2>
+                <p>Оставьте контакты — мы уточним детали и подтвердим удобное время.</p>
+
+
+                <form>
+                    <div class="form__block">
+                        <label for="name">Ваше имя <span>*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Например, Анна" required>
+                        <p class="error hidden">Введите имя</p>
+                    </div>
+
+
+                    <div class="form__block">
+                        <label for="phone">Телефон или Telegram <span>*</span></label>
+                        <input type="text" id="phone" name="phone" placeholder="+375 29 000-00-00" required>
+                        <p class="error hidden">Оставьте телефон или Telegram</p>
+                    </div>
+
+
+
+                    <div class="form__block">
+                        <label for="receiving">Как получить заказ <span>*</span></label>
+                        <select name="receiving" id="receiving" required>
+                            <option value="pickup">Самовывоз из магазина</option>
+                            <option value="delivery">Доставка курьером</option>
+                        </select>
+                        <p class="error hidden"></p>
+                    </div>
+
+
+
+                    <div class="form__block">
+                        <label for="date">Желаемая дата <span>*</span></label>
+                        <input type="date" id="date" name="date" required>
+                        <p class="error hidden">Выберите дату</p>
+                    </div>
+
+
+                    <div class="form__block">
+                        <label for="comment">Комментарий <span>необязательно</span></label>
+                        <textarea name="comment" id="comment" placeholder="Например, позвонить после 18:00"></textarea>
+                    </div>
+                    <button type="submit">Отправить заявку <span aria-hidden="true">↗</span></button>
+                </form>
+            </div>
+
+            <div>
+                <h3>Праздник начинается с мелочей</h3>
+                <p>Мы проверим наличие и свяжемся, чтобы ваш подарок приехал именно тогда, когда нужно.</p>
+                <ul>
+                    <li>Соберём за 1 день</li>
+                    <li>Бережная упаковка</li>
+                </ul>
+            </div>
+        </section>
+
+
+
+
+        <!-- FAQ секция -->
+        <section class="FAQ-section" id="FAQ-section">
+            <div>
+                <div class="quote">
+                    <hr>Есть вопросы?
+                </div>
+                <h2>Мы рядом,<br><span>чтобы помочь</span></h2>
+            </div>
+            <div>
+                <div class="question">
+                    <p class="question__name">Можно ли изменить состав готового набора? <span
+                            class="question__btn">×</span></p>
+                    <p class="question__answer">Да, напишите нам в комментарии к заявке — заменим позицию или соберём
+                        похожий вариант.</p>
+                </div>
+
+
+                <div class="question">
+                    <p class="question__name">За сколько дней нужно оформить заказ? <span class="question__btn">×</span>
+                    </p>
+                    <p class="question__answer">Обычно достаточно одного дня. Для заказов от пяти боксов лучше оставить
+                        заявку за 2–3 дня.</p>
+                </div>
+
+
+                <div class="question">
+                    <p class="question__name">Есть ли доставка в день заказа? <span class="question__btn">×</span></p>
+                    <p class="question__answer">По возможности — да. Мы подтвердим доступные слоты после получения
+                        заявки.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- футер -->
+        <footer>
+            <div class="footer__block">
+                <a href="#header" class="footer__brand"><span aria-hidden="true">✦</span> Северный<br>Огонёк</a>
+                <p>Крафтовые подарки<br>с северным характером.</p>
+            </div>
+
+
+            <div class="footer__block">
+                <h2>Приходите в гости</h2>
+                <p>ул. Зимняя, 14</p>
+                <p>Минск</p>
+            </div>
+
+
+
+            <div class="footer__block">
+                <h2>Часы в праздники</h2>
+                <p>24–30 декабря</p>
+                <p>10:00 — 20:00</p>
+            </div>
+
+
+
+            <div class="footer__block">
+                <h2>Написать нам</h2>
+                <p><a href="tel:+375290000000">+375 29 000-00-00</a></p>
+                <p><a href="https://t.me/">Telegram →</a></p>
+            </div>
+
+        </footer>
+    </main>
+</body>
+
+</html>
